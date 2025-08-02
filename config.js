@@ -11,15 +11,33 @@
  *************************************************************************************************/
 
 // Put your CA certificate data here in PEM format:
+// BurpSuite CA certificate data:
 const CERT_PEM = `-----BEGIN CERTIFICATE-----
-
-[!! Put your CA certificate data here, in PEM format !!]
-
+MIIDqDCCApCgAwIBAgIFALdocVEwDQYJKoZIhvcNAQELBQAwgYoxFDASBgNVBAYT
+C1BvcnRTd2lnZ2VyMRQwEgYDVQQIEwtQb3J0U3dpZ2dlcjEUMBIGA1UEBxMLUG9y
+dFN3aWdnZXIxFDASBgNVBAoTC1BvcnRTd2lnZ2VyMRcwFQYDVQQLEw5Qb3J0U3dp
+Z2dlciBDQTEXMBUGA1UEAxMOUG9ydFN3aWdnZXIgQ0EwHhcNMTQwNjE2MTIxNDI5
+WhcNMzIwNjE2MTIxNDI5WjCBijEUMBIGA1UEBhMLUG9ydFN3aWdnZXIxFDASBgNV
+BAgTC1BvcnRTd2lnZ2VyMRQwEgYDVQQHEwtQb3J0U3dpZ2dlcjEUMBIGA1UEChML
+UG9ydFN3aWdnZXIxFzAVBgNVBAsTDlBvcnRTd2lnZ2VyIENBMRcwFQYDVQQDEw5Q
+b3J0U3dpZ2dlciBDQTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBALry
+7C8MCqXX3nYcpKRY/COyRUsSuYMaM23i6UdGQdVzNn/3Bh+XJ9d0bjQiH5TwbgBS
+HAxcmztgbrY3bEG/7g5gk92hgGpI6TA0DTOFqoUZyHrucSOYXfCQcbpm2ytmkzKH
+sSCaqnxVbC6P3G+LihhyYVSNYrzFzDo3xvEaRfckZODsDmuuJbipr2BJbwY3l1Ma
++Etw9y+i+b0LpD7rMwdaq8v65E3wX8UVJegxZcnHj+emiyMKho6AlADFuFRrDSG4
+k0larYHgFw/GlWrEIq/QDpW3Mj+aYn5pHly0nLo+M8PytOqcsIq8jJrjeOpbx1oC
+UAtUKIFakGOY0rSXJIUCAwEAAaMTMBEwDwYDVR0TAQH/BAUwAwEB/zANBgkqhkiG
+9w0BAQsFAAOCAQEAh8pBsd4YaI7RU74LZVj8CP+bLAQ61ZJ1AAi7pTLz8C9hj0r7
+BXyLp5fzY5C9GG7u6g3ycph/EaGWVbRWnHUg3uxnHbWmudwgaJLpcwKkYgFuKtRi
+jz6X8zfQiE1lxnI0T5ON7Kzky23NfbJozfwjYKezEjB5YJRChKMQ/HmKaB1bpdXF
+r1q4UYdwoaTdqk1kSxH33Asg1577bIWtrG/36pKgTrZFjaz5WmELshw8TaQqPzsu
+BkLjTcJzvpN4/Cm+dvpYkSdwuSSaaj1mKX3LZdSTBwunzcr+y5udwh7GJsVasbVZ
+lcIPY6Mm3meTiWh/ZIYPPcs163HqqPry2bt7fg==
 -----END CERTIFICATE-----`;
 
 // Put your intercepting proxy's address here:
-const PROXY_HOST = '127.0.0.1';
-const PROXY_PORT = 8000;
+const PROXY_HOST = '192.168.1.220';
+const PROXY_PORT = 8080;
 
 // If you like, set to to true to enable extra logging:
 const DEBUG_MODE = false;
